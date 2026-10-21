@@ -10,6 +10,7 @@ From this project directory in an Anaconda PowerShell prompt:
 conda activate openfemg
 python -m pip install -r requirements.txt
 python -m app.main --source simulator
+python -m app.main --source ble
 ```
 
 Use `--no-camera` to disable initial webcam capture. Select or create a profile at startup; the last selected profile is preselected. Its name and notes can be edited in the selector. Click the profile name to switch profiles.
@@ -78,4 +79,14 @@ The format selector describes text sent by your Arduino, one message per line. I
 
 Select the format that matches the firmware's output. Choosing a two-sensor format cannot make single-sensor firmware send a second value. The simulator generates two channels directly and ignores these text formats.
 
-The app uses a dark theme, native Qt action icons, and a waveform app icon. Activity bars use a fixed blue–cyan–green–yellow–red gradient across 0–1023, with the remaining range dimmed and a white current-value marker. Colors indicate magnitude, not clinical targets.
+The app uses a dark theme, native Qt action icons, and a waveform app icon. Activity bars use a blue–cyan–green–yellow–red gradient across the selected display range, with the remaining range dimmed and a white current-value marker. Colors indicate magnitude, not clinical targets.
+
+## Live limits, peaks, and bar smoothing
+
+Each side has independent **Y / bar limits** boxes. They default to **0–1023**, the Arduino Uno's 10-bit ADC range, and control both the plot and bar scale. Automatic Y-axis scaling is disabled. Type a value and press Enter or leave the box to apply it. Minimum must be below maximum; invalid limits leave the previous valid range in effect. Values outside the range remain in the data but are clipped visually; the numeric labels still show their actual values.
+
+**Bar average** averages the latest N incoming samples for the bar and its large numeric label. Default: **10 samples**; choose **1** for no smoothing. Larger windows are steadier but respond more slowly (10 samples at 100 Hz covers about 0.1 seconds). The average uses available samples in the live ten-second buffer, up to N. The line plot and saved source samples remain unsmoothed.
+
+The red bar marker and **Peak** label hold the highest individual sample since reset, after display baseline/scale and before bar averaging. A short spike still counts even if it is omitted from the downsampled plot. **Reset peak** clears that side's maximum and excludes earlier setup spikes still visible on the plot. Peaks also reset on recording start, source reconnect/switch, profile change, sensor reassignment, or baseline/scale changes. Peaks survive scrolling out of the visible timeline. They are live feedback, not saved summary measurements.
+
+Limits and averaging remain adjustable during recording. Their initial values are included in session metadata; subsequent display changes do not alter recorded samples. These controls start at their defaults when the app is reopened.

@@ -105,9 +105,13 @@ class MainWindow(QMainWindow):
             fields.addRow("Location",location)
             fields.addRow("Display baseline",baseline)
             fields.addRow("Display scale",scale)
+            fields.addRow("Y / bar limits",self.panels[side].limits_widget)
             column.addWidget(group)
             column.addWidget(self.panels[side],1)
             self.channels.append((channel,role,location,baseline,scale))
+            channel.currentIndexChanged.connect(self.panels[side].reset_peak)
+            baseline.valueChanged.connect(self.panels[side].reset_peak)
+            scale.valueChanged.connect(self.panels[side].reset_peak)
             self.metadata_controls.extend([channel,role,location,baseline,scale])
             center.addLayout(column,1)
             if side == 0:
@@ -168,12 +172,16 @@ class MainWindow(QMainWindow):
         if dialog.exec():
             self.user = dialog.user
             self.profile.setText(self.user['name'])
+            for panel in self.panels:
+                panel.reset_peak()
     def connect_source(self):
         if self.stopping_source:
             return
         try:
             mode = ["single","dual","timestamped"][self.protocol.currentIndex()]
             self.acquisition.start(Simulator() if self.source.currentIndex() == 0 else BLESource(mode))
+            for panel in self.panels:
+                panel.reset_peak()
         except Exception as exc:
             logging.exception("Source switch failed")
             QMessageBox.warning(self,"Source error",str(exc))
@@ -234,6 +242,7 @@ class MainWindow(QMainWindow):
         for side,(channel,role,location,baseline,scale) in zip(["left","right"],self.channels):
             metadata['channels'].append(dict(side=side,channel=channel.currentText(),role=role.currentText(),
                 location=location.text(),baseline=baseline.value(),scale=scale.value()))
+        metadata['initial_display_settings'] = [panel.display_settings() for panel in self.panels]
         sid = None
         try:
             sid,path = self.repo.begin_session(self.user['id'],self.exercise.currentText().strip(),self.notes.text(),metadata)
@@ -242,6 +251,8 @@ class MainWindow(QMainWindow):
                 self.recorder,self.sid = recorder,sid
                 self.acquisition.consumer = recorder.accept
             self.freeze_metadata(True)
+            for panel in self.panels:
+                panel.reset_peak()
         except Exception as exc:
             if sid:
                 self.repo.finish(sid,0,"error")
@@ -264,14 +275,14 @@ class MainWindow(QMainWindow):
         now = time.perf_counter()
         self.update_connection_status()
         samples = [s for s in self.acquisition.snapshot() if now-s.host_time <= 10]
-        # Bound the renderer independently of acquisition and full recording.
-        stride = max(1,(len(samples)+1999)//2000)
-        samples = samples[::stride]
+        # Keep full-resolution samples for feedback; each panel downsamples only its curve.
         for panel,(channel,role,location,baseline,scale) in zip(self.panels,self.channels):
             processor = DisplayProcessor(baseline.value(),scale.value())
             index = channel.currentIndex()
             values = [processor.process(s.channel_1 if index == 0 else s.channel_2 if index == 1 else None) for s in samples]
-            panel.update_data([s.host_time-now for s in samples],[float('nan') if v is None else v for v in values])
+            panel.update_data([s.host_time-now for s in samples],
+                              [float('nan') if v is None else v for v in values],
+                              [s.host_time for s in samples])
         if self.recorder:
             self.record_status.setText(f"RECORDING • {self.recorder.count} samples • {now-self.recorder.origin:.1f} s")
             if self.recorder.error:
