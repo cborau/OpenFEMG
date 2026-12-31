@@ -1,8 +1,9 @@
 """Shared application palette and native Qt action icons."""
+
 from pathlib import Path
 
 import pyqtgraph as pg
-from PySide6.QtGui import QColor, QFont, QIcon, QPalette, QPainter
+from PySide6.QtGui import QColor, QFont, QIcon, QPainter, QPalette
 from PySide6.QtWidgets import QStyle
 
 
@@ -11,12 +12,19 @@ def apply_theme(app):
     app.setFont(QFont("Segoe UI", 9))
     palette = QPalette()
     colors = {
-        "Window": "#111827", "WindowText": "#e5edf7",
-        "Base": "#172232", "AlternateBase": "#1e293b",
-        "Text": "#e5edf7", "Button": "#253247", "ButtonText": "#e5edf7",
-        "Highlight": "#2563eb", "HighlightedText": "#ffffff",
-        "ToolTipBase": "#253247", "ToolTipText": "#e5edf7",
-        "PlaceholderText": "#94a3b8", "Link": "#38bdf8",
+        "Window": "#111827",
+        "WindowText": "#e5edf7",
+        "Base": "#172232",
+        "AlternateBase": "#1e293b",
+        "Text": "#e5edf7",
+        "Button": "#253247",
+        "ButtonText": "#e5edf7",
+        "Highlight": "#2563eb",
+        "HighlightedText": "#ffffff",
+        "ToolTipBase": "#253247",
+        "ToolTipText": "#e5edf7",
+        "PlaceholderText": "#94a3b8",
+        "Link": "#38bdf8",
     }
     for role, color in colors.items():
         palette.setColor(getattr(QPalette.ColorRole, role), QColor(color))

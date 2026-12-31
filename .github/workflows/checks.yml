@@ -1,0 +1,44 @@
+name: Checks
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    strategy:
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+      fail-fast: false
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install -r requirements.txt ruff==0.17.8
+      - run: python -m pip check
+      - run: python -m ruff check app tests examples
+      - run: python -m ruff format --check app tests examples
+      - run: python -m unittest discover -s tests -v
+      - run: python -m app.main --smoke
+      - run: python -c "import mediapipe as mp, cv2; print(mp.tasks.vision.FaceLandmarker, cv2.__version__)"
+
+  firmware:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: arduino/setup-arduino-cli@b3cda96fddef6af6c56b4c5efb5c47e2357935db # v2.1.0
+      - run: arduino-cli core update-index
+      - run: arduino-cli core install arduino:avr@1.8.8
+      - run: arduino-cli compile --fqbn arduino:avr:uno firmware/OpenFEMG
+      - run: arduino-cli compile --fqbn arduino:avr:uno --build-property compiler.cpp.extra_flags=-DOPENFEMG_CHANNELS=2 firmware/OpenFEMG

@@ -1,8 +1,14 @@
-"""Asyncio stays entirely in its worker thread; samples never queue Qt events."""
+"""One asyncio loop per acquisition worker. Samples never queue Qt events."""
+
 import asyncio
-import threading
 import logging
+import threading
 from collections import deque
+
+from app.data.models import Sample
+
+from .base import DataSource
+
 
 class AcquisitionManager:
     def __init__(self):
@@ -13,31 +19,34 @@ class AcquisitionManager:
         self.loop = None
         self.task = None
         self.consumer = None
-        self.origin = 0
 
-    def emit(self, sample):
+    def emit(self, sample: Sample) -> None:
+        # Swapping the recorder under this same lock defines an exact cut-over.
         with self.lock:
             self.samples.append(sample)
             if self.consumer:
                 self.consumer(sample)
 
-    def start(self, source):
+    def start(self, source: DataSource):
         self.stop()
         self.samples.clear()
         ready = threading.Event()
+
         def worker():
             async def run():
                 self.loop = asyncio.get_running_loop()
                 self.task = asyncio.current_task()
                 ready.set()
                 await source.run(self.emit, lambda s: setattr(self, "status", s))
+
             try:
                 asyncio.run(run())
             except asyncio.CancelledError:
                 pass
             except Exception:
-                logging.exception("Acquisition worker failed")
+                logging.getLogger(__name__).exception("Acquisition worker failed")
                 self.status = "Acquisition error (see log)"
+
         self.thread = threading.Thread(target=worker, daemon=True)
         self.thread.start()
         ready.wait(2)
@@ -59,6 +68,6 @@ class AcquisitionManager:
             except RuntimeError:
                 pass
 
-    def snapshot(self):
+    def snapshot(self) -> list[Sample]:
         with self.lock:
             return list(self.samples)

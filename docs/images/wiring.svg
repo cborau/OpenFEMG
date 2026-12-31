@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1000" height="1224" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 612" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>OpenFEMG two-channel wiring diagram</title>
+	<desc>Two MyoWare sensors feed A0 and A3. A battery and a BLE bridge keep the sensor unit separate from the PC.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="612"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-612)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="500" height="612" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 5,595 L 39,595" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 22,605 L 22,585" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="22" cy="595" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<text x="45" y="592" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1184) scale(1,-1)">Junction</text>
+			<path d="M 94,595 L 128,595" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 111,605 L 111,585" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 111,598 L 111,592" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 6;"/>
+			<path d="M 111,599 L 111,591" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="133" y="592" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1184) scale(1,-1)">No junction</text>
+			<circle cx="210" cy="595" r="2.4" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="221" y="592" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1184) scale(1,-1)">Terminal</text>
+			<text x="4" y="568" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.6px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,1136) scale(1,-1)">Sensing circuit inside the dashed boundary</text>
+			<rect x="367" y="576" width="128" height="34" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="373.846923828125" y="596" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1192) scale(1,-1)">PC running OpenFEMG</text>
+			<text x="386.85693359375" y="584" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1168) scale(1,-1)">Bluetooth LE receiver</text>
+			<rect x="1" y="100" width="498" height="449" style="stroke: rgb(32%,32%,32%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(100%,100%,100%); fill-rule: evenodd; stroke-dasharray: 5, 3;"/>
+			<path d="M 434,522 L 434,576" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95; stroke-dasharray: 2.5, 2;"/>
+			<polygon points="434 575, 436.34 569, 431.66 569" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<text x="319.111181640625" y="561" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.3px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1122) scale(1,-1)">BLE notifications on FFE1</text>
+			<text x="372.8529296875" y="537" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.1px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1074) scale(1,-1)">Wireless link</text>
+			<path d="M 31,473 L 31,488" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 31,488 L 71,488" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 92,488 L 128,488" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 31,466 L 31,453" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 31,453 L 128,453" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 21,473 L 41,473" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 25,466 L 37,466" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="41.2294921875" y="475" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,950) scale(1,-1)">+</text>
+			<text x="41.2294921875" y="461" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,922) scale(1,-1)">−</text>
+			<path d="M 71,488 L 91,498" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="71" cy="488" r="1.9" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="92" cy="488" r="1.9" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="73.84033203125" y="506" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.7px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1012) scale(1,-1)">S1</text>
+			<text x="30.227294921874993" y="433" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,866) scale(1,-1)">B1   9 V battery</text>
+			<text x="37.9320068359375" y="421" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,842) scale(1,-1)">Snap lead to J1</text>
+			<text x="37.6746826171875" y="409" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,818) scale(1,-1)">Centre positive</text>
+			<rect x="128" y="358" width="128" height="164" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="157.673828125" y="508" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1016) scale(1,-1)">U1   UNO R3</text>
+			<text x="136" y="485" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,970) scale(1,-1)">J1  Centre</text>
+			<text x="136" y="450" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,900) scale(1,-1)">J1  Sleeve</text>
+			<text x="236.77734375" y="485" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,970) scale(1,-1)">5V</text>
+			<circle cx="256" cy="488" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="212.28173828125" y="450" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,900) scale(1,-1)">D2  (RX)</text>
+			<circle cx="256" cy="453" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="212.99560546875" y="415" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,830) scale(1,-1)">D3  (TX)</text>
+			<circle cx="256" cy="418" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="228.509765625" y="373" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,746) scale(1,-1)">GND</text>
+			<circle cx="256" cy="376" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="128" cy="488" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="128" cy="453" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="138" y="415" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.1px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,830) scale(1,-1)">Screw terminal</text>
+			<text x="138" y="404" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.1px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,808) scale(1,-1)">shield</text>
+			<text x="152.606689453125" y="366" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.7px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,732) scale(1,-1)">A0</text>
+			<circle cx="159" cy="358" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="204.606689453125" y="366" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.7px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,732) scale(1,-1)">A3</text>
+			<circle cx="211" cy="358" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="395" y="358" width="80" height="164" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="400.509716796875" y="508" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,1016) scale(1,-1)">U2   BLE UART</text>
+			<text x="403" y="485" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,970) scale(1,-1)">VCC  (5 V)</text>
+			<circle cx="395" cy="488" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="403" y="450" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,900) scale(1,-1)">TXD</text>
+			<circle cx="395" cy="453" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="403" y="415" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,830) scale(1,-1)">RXD</text>
+			<circle cx="395" cy="418" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="403" y="373" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,746) scale(1,-1)">GND</text>
+			<circle cx="395" cy="376" r="2" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="413.424951171875" y="396" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.2px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,792) scale(1,-1)">3.3 V logic</text>
+			<path d="M 258,488 L 393,488" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 258,453 L 393,453" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 258,376 L 393,376" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="260 453, 266 455.34, 266 450.66" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<path d="M 258,418 L 393,418" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 327,418 L 327,376" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<rect x="280.5" y="414.59999999999997" width="24.0" height="6.800000000000011" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="273.713671875" y="426" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,852) scale(1,-1)">R1   1 kΩ</text>
+			<rect x="323.6" y="386" width="6.800000000000011" height="22" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="336" y="394.0" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,788) scale(1,-1)">R2   2 kΩ</text>
+			<circle cx="327" cy="418" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<circle cx="327" cy="376" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<polygon points="390 418, 384 415.66, 384 420.34" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<path d="M 271,488 L 271,535" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 271,535 L 12,535" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 12,535 L 12,318" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 12,318 L 309,318" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="271" cy="488" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<text x="275" y="498" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,996) scale(1,-1)">Regulated 5 V</text>
+			<text x="314.84111328125" y="461" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,922) scale(1,-1)">UART</text>
+			<text x="64.580224609375" y="324" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,648) scale(1,-1)">+5 V</text>
+			<path d="M 382,376 L 382,294" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 174,294 L 427,294" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="382" cy="376" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<circle cx="382" cy="294" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<text x="212.719091796875" y="300" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.6px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,600) scale(1,-1)">Common GND</text>
+			<circle cx="56" cy="318" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<path d="M 159,356 L 159,341" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 159,341 L 115,341" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 115,341 L 115,262" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="115 334, 117.34 328, 112.66 328" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<text x="55.58671875" y="344" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,688) scale(1,-1)">ENV1 to A0</text>
+			<path d="M 56,318 L 56,262" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 174,294 L 174,262" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="35.24345703125" y="271" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,542) scale(1,-1)">J2</text>
+			<circle cx="56" cy="274" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="115" cy="274" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="174" cy="274" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="29" y="189" width="172" height="73" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="64.30908203125" y="223" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,446) scale(1,-1)">M1   MyoWare 2.0</text>
+			<rect x="29" y="117" width="172" height="42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="70.27197265625" y="144" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9.4px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,288) scale(1,-1)">X1   Cable Shield</text>
+			<text x="48.6600341796875" y="249" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,498) scale(1,-1)">VIN</text>
+			<text x="47.80712890625" y="198" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,396) scale(1,-1)">MID</text>
+			<path d="M 56,189 L 56,159" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="56" cy="174" r="2.5" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="49.525390625" y="126" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,252) scale(1,-1)">Tip</text>
+			<path d="M 56,117 L 56,42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="56" cy="42" r="8" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="56" cy="42" r="3" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="47.99990234375" y="19" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.3px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,38) scale(1,-1)">MID</text>
+			<text x="106.2281494140625" y="249" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,498) scale(1,-1)">ENV</text>
+			<text x="105.8629150390625" y="198" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,396) scale(1,-1)">END</text>
+			<path d="M 115,189 L 115,159" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="115" cy="174" r="2.5" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="105.474853515625" y="126" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,252) scale(1,-1)">Ring</text>
+			<path d="M 115,117 L 115,42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="115" cy="42" r="8" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="115" cy="42" r="3" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="106.0779052734375" y="19" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.3px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,38) scale(1,-1)">END</text>
+			<text x="164.2548828125" y="249" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,498) scale(1,-1)">GND</text>
+			<text x="165.9171142578125" y="198" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,396) scale(1,-1)">REF</text>
+			<path d="M 174,189 L 174,159" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="174" cy="174" r="2.5" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="159.7620849609375" y="126" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,252) scale(1,-1)">Sleeve</text>
+			<path d="M 174,117 L 174,42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="174" cy="42" r="8" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="174" cy="42" r="3" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="166.1072998046875" y="19" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.3px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,38) scale(1,-1)">REF</text>
+			<text x="75.8129638671875" y="171" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.7px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,342) scale(1,-1)">Snap</text>
+			<text x="134.8129638671875" y="171" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.7px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,342) scale(1,-1)">Snap</text>
+			<text x="77.85498046875" y="77" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,154) scale(1,-1)">W1</text>
+			<text x="128.881396484375" y="77" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.1px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,154) scale(1,-1)">3.5 mm</text>
+			<text x="136.641259765625" y="66" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.1px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,132) scale(1,-1)">TRS</text>
+			<text x="42.57402343749999" y="4" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.8px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,8) scale(1,-1)">Channel 1 electrode contacts</text>
+			<path d="M 211,356 L 211,341" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 211,341 L 368,341" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 368,341 L 368,262" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<polygon points="368 334, 370.34 328, 365.66 328" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,6%,6%); fill-rule: evenodd;"/>
+			<text x="393" y="344" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,688) scale(1,-1)">ENV2 to A3</text>
+			<path d="M 309,318 L 309,262" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 427,294 L 427,262" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<text x="288.24345703125" y="271" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.2px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,542) scale(1,-1)">J3</text>
+			<circle cx="309" cy="274" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="368" cy="274" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="427" cy="274" r="2.1" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="282" y="189" width="172" height="73" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="317.30908203125" y="223" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 10px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,446) scale(1,-1)">M2   MyoWare 2.0</text>
+			<rect x="282" y="117" width="172" height="42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.9; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="323.27197265625" y="144" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 9.4px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,288) scale(1,-1)">X2   Cable Shield</text>
+			<text x="301.6600341796875" y="249" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,498) scale(1,-1)">VIN</text>
+			<text x="300.80712890625" y="198" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,396) scale(1,-1)">MID</text>
+			<path d="M 309,189 L 309,159" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="309" cy="174" r="2.5" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="302.525390625" y="126" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,252) scale(1,-1)">Tip</text>
+			<path d="M 309,117 L 309,42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="309" cy="42" r="8" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="309" cy="42" r="3" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="300.99990234375" y="19" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.3px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,38) scale(1,-1)">MID</text>
+			<text x="359.2281494140625" y="249" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,498) scale(1,-1)">ENV</text>
+			<text x="358.8629150390625" y="198" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,396) scale(1,-1)">END</text>
+			<path d="M 368,189 L 368,159" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="368" cy="174" r="2.5" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="358.474853515625" y="126" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,252) scale(1,-1)">Ring</text>
+			<path d="M 368,117 L 368,42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="368" cy="42" r="8" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="368" cy="42" r="3" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="359.0779052734375" y="19" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.3px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,38) scale(1,-1)">END</text>
+			<text x="417.2548828125" y="249" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,498) scale(1,-1)">GND</text>
+			<text x="418.9171142578125" y="198" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,396) scale(1,-1)">REF</text>
+			<path d="M 427,189 L 427,159" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="427" cy="174" r="2.5" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="412.7620849609375" y="126" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,252) scale(1,-1)">Sleeve</text>
+			<path d="M 427,117 L 427,42" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<circle cx="427" cy="42" r="8" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="427" cy="42" r="3" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.85; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="419.1072998046875" y="19" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.3px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,38) scale(1,-1)">REF</text>
+			<text x="328.8129638671875" y="171" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.7px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,342) scale(1,-1)">Snap</text>
+			<text x="387.8129638671875" y="171" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 7.7px;fill: rgb(32%,32%,32%); stroke:none;" transform="translate(0,342) scale(1,-1)">Snap</text>
+			<text x="330.85498046875" y="77" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.5px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,154) scale(1,-1)">W2</text>
+			<text x="381.881396484375" y="77" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.1px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,154) scale(1,-1)">3.5 mm</text>
+			<text x="389.641259765625" y="66" style="font-family: DejaVu Sans, Arial, sans-serif; font-size: 8.1px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,132) scale(1,-1)">TRS</text>
+			<text x="295.5740234375" y="4" style="font-family: DejaVu Sans, Arial, sans-serif; font-weight: bold; font-size: 8.8px;fill: rgb(6%,6%,6%); stroke:none;" transform="translate(0,8) scale(1,-1)">Channel 2 electrode contacts</text>
+			<path d="M 115,321 L 115,315" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 6;"/>
+			<path d="M 115,322 L 115,314" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 309,297 L 309,291" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 6;"/>
+			<path d="M 309,298 L 309,290" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+			<path d="M 368,297 L 368,291" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 6;"/>
+			<path d="M 368,298 L 368,290" style="stroke: rgb(6%,6%,6%); stroke-linecap: butt; stroke-width: 0.95;"/>
+		</g>
+	</g>
+</svg>
